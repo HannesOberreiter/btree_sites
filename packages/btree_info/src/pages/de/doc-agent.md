@@ -136,7 +136,7 @@ Wenn dein Konto oder deine Imkerei gelöscht wird, werden alle zugehörigen Agen
 
 Auf der Agent-Keys-Seite in b.tree findest du einen gebrauchsfertigen **Skill-Installations-Prompt**. Kopiere ihn und füge ihn in deinen KI-Agenten oder Skill-Editor ein. Der Prompt erklärt:
 
-- Wie man sich bei der b.tree API authentifiziert
+- Wie man sich über MCP verbindet oder bei der b.tree API authentifiziert
 - Wie man verfügbare Tools über OpenAPI entdeckt
 - Die b.tree Datenmodell-Konventionen
 - Best Practices für das Erstellen und Aktualisieren von Einträgen
@@ -196,6 +196,17 @@ Nach der Verbindung kannst du Claude beispielsweise bitten, deine Bienenstände 
 Wenn du einen europäischen KI-Anbieter bevorzugst, kannst du mit **Mistral AI** deine Imkerei über b.tree MCP verwalten. Öffne [Verbindungen in Le Chat](https://chat.mistral.ai/connections), füge die oben angegebene b.tree-MCP-Server-URL hinzu und bestätige den Zugriff über die b.tree-OAuth-Anmeldung.
 
 Nach der Verbindung kannst du Mistral beispielsweise bitten, deine Bienenstände aufzulisten, eine Fütterung zu erfassen oder deine letzten Durchsichten auszuwerten.
+
+#### Beispiel: OpenClaw
+
+b.tree ist auf [ClawHub](https://clawhub.ai/hannesoberreiter/plugins/btree) als Plugin `@hannesoberreiter/btree` verfügbar. Das Plugin enthält den b.tree-MCP-Server und den b.tree-Skill. Dein Agent kennt damit sofort die Werkzeuge und die b.tree-Konventionen. Installiere das Plugin und melde dich an:
+
+```bash
+openclaw plugins install @hannesoberreiter/btree
+openclaw mcp login btree
+```
+
+Dein Browser öffnet b.tree. Melde dich an, prüfe den angeforderten Zugriff und stimme zu. Starte danach eine neue Sitzung und bitte deinen Agenten, deine Bienenstände aufzulisten.
 
 Die oben beschriebene Agent API ist der empfohlene Einstieg für Automatisierungen mit OpenAPI oder direkten HTTP-Aufrufen. Die Agent API nutzt einen manuell erstellten Schlüssel.
 

@@ -136,7 +136,7 @@ When your account or company is deleted, all associated agent keys are automatic
 
 On the Agent Keys page in b.tree, you'll find a ready-to-use **skill installation prompt**. Copy it and paste it into your AI agent or skill editor. The prompt teaches it:
 
-- How to authenticate with the b.tree API
+- How to connect through MCP or authenticate with the b.tree API
 - How to discover available tools via OpenAPI
 - The b.tree data model conventions
 - Best practices for creating and updating records
@@ -196,6 +196,17 @@ Once connected, ask Claude to list your apiaries, record a feeding for all hives
 If you prefer a European AI provider, you can use **Mistral AI** to manage your beekeeping operation through b.tree MCP. Open [Connections in Le Chat](https://chat.mistral.ai/connections), add the b.tree MCP server URL shown above, and follow the b.tree OAuth login to approve access.
 
 Once connected, ask Mistral to list your apiaries, record a feeding, or review your latest inspections.
+
+#### Example: OpenClaw
+
+b.tree is available on [ClawHub](https://clawhub.ai/hannesoberreiter/plugins/btree) as the plugin `@hannesoberreiter/btree`. The plugin contains the b.tree MCP server and the b.tree skill, so your agent knows the tools and the b.tree conventions at once. Install the plugin and sign in:
+
+```bash
+openclaw plugins install @hannesoberreiter/btree
+openclaw mcp login btree
+```
+
+Your browser opens b.tree. Sign in, review the requested access, and approve it. Then start a new session and ask your agent to list your apiaries.
 
 The Agent API described above is the recommended starting point for automation with OpenAPI or direct HTTP calls. Agent API authentication uses a manually generated key.
 
