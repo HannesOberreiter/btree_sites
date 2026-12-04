@@ -76,13 +76,13 @@ Für Benutzer gibt es drei Ränge, die durch Klicken auf das Rangsymbol geänder
 
 - Admin: Kann alles hinzufügen, ändern und löschen und Benutzer hinzufügen oder entfernen.
 - User: Kann keine Bienenstöcke löschen, den API-Zugang nicht ändern und die Benutzer nicht ändern.
-- Read-Only: Dieser Benutzer kann sich die Daten nur ansehen, aber keine Änderungen vornehmen.
+- Read-Only: Dieser Benutzer kann sich die Daten nur ansehen, aber keine Änderungen vornehmen. Er kann auch WizBee nicht verwenden, kein Premium bezahlen, keinen Gutschein einlösen und die API-Einstellungen nicht sehen, und in der Benutzerliste sieht er nur seinen eigenen Eintrag. Der Rang gilt pro Imkerei.
 
 Hinweis: Die Premium-Mitgliedschaft gilt pro Unternehmen und nicht pro Benutzer, d. h. du musst nur einmal Premium bezahlen, egal wie viele Benutzer in deiner Imkerei aktiv sind.
 
 ### WizBee KI-Assistent (Premium)
 
-WizBee [/wizbee](https://app.btree.at/wizbee) ist ein KI-gestützter Imkerei-Assistent für Premium-Mitglieder. Stelle Imkerei-Fragen in natürlicher Sprache. WizBee arbeitet auch mit deinen eigenen Daten: Fütterungen, Behandlungen, Ernten, Kontrollen, Aufgaben und Lagerbestand anlegen und ändern, Statistiken anzeigen und das Wetter am Bienenstand abfragen. Du kannst tippen oder die Spracheingabe verwenden. Jede Anfrage zählt zum monatlichen Nutzungsbudget. WizBee ist über das Hauptnavigationsmenü erreichbar.
+WizBee [/wizbee](https://app.btree.at/wizbee) ist ein KI-gestützter Imkerei-Assistent für Premium-Mitglieder. Stelle Imkerei-Fragen in natürlicher Sprache. WizBee arbeitet auch mit deinen eigenen Daten: Fütterungen, Behandlungen, Ernten, Kontrollen, Aufgaben und Lagerbestand anlegen und ändern, Statistiken anzeigen und das Wetter am Bienenstand abfragen. Du kannst tippen oder die Spracheingabe verwenden. Jede Anfrage zählt zum monatlichen Nutzungsbudget. WizBee ist über das Hauptnavigationsmenü erreichbar. Benutzer mit dem Rang Read-Only können WizBee nicht verwenden.
 
 Videoerklärung: [b.tree - Tutorial - WizBee KI-Assistent (Premium) - Deutsch](https://www.btree.tv/de/watch/wizbee/)
 

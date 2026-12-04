@@ -76,13 +76,13 @@ For users, there are three ranks which can be changed by clicking on the rank ic
 
 - Admin: Can add, change and delete everything and add or remove users.
 - User: Cannot delete hives, apiaries or change the API access and cannot change the users.
-- Read-Only: This user can only look at the data, but cannot make any changes.
+- Read-Only: This user can only look at the data, but cannot make any changes. This user also cannot use WizBee, pay for Premium, redeem a coupon or see the API settings, and sees only their own entry in the user list. The rank applies per company.
 
 Hint: Premium membership is per company and not per user, i.e. you only need to pay premium once no matter how many users are active in your company.
 
 ### WizBee AI Assistant (Premium)
 
-WizBee [/wizbee](https://app.btree.at/wizbee) is an AI-powered beekeeping assistant available to premium members. You can ask beekeeping questions in plain language, and WizBee can also work with your own records: create and update feedings, treatments, harvests, checkups, todos and stock, show statistics, and check the apiary weather. You can type or use voice input. Each query counts toward a monthly usage budget. Access WizBee from the main navigation menu.
+WizBee [/wizbee](https://app.btree.at/wizbee) is an AI-powered beekeeping assistant available to premium members. You can ask beekeeping questions in plain language, and WizBee can also work with your own records: create and update feedings, treatments, harvests, checkups, todos and stock, show statistics, and check the apiary weather. You can type or use voice input. Each query counts toward a monthly usage budget. Access WizBee from the main navigation menu. Users with the rank Read-Only cannot use WizBee.
 
 Video explanation: [b.tree - Tutorial - WizBee AI Assistant (Premium) - English](https://www.btree.tv/watch/wizbee/)
 
