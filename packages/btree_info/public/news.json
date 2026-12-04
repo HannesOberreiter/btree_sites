@@ -1,6 +1,64 @@
 {
   "en": [
     {
+      "version": "Web app 7.16.0 · Server 7.18.0",
+      "versions": [
+        "btree-server-7.18.0",
+        "btree-client-7.16.0"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "title": "BeeBreed Breeding Mode",
+          "description": "Admins can enable the BeeBreed breeding mode in Settings > Breeding. The checkup form then shows five breeding ratings on a 1 to 4 scale, the queen form warns about names that are not BeeBreed queen codes, and harvest types can be mapped to BeeBreed harvest sections."
+        },
+        {
+          "title": "Restricted View for Read-Only Members",
+          "description": "Read-only members of a company no longer see WizBee, the Premium page, the API link, and the member list shows only their own entry. Their own companies remain unchanged."
+        },
+        {
+          "title": "b.tree Plugin for AI Assistants",
+          "description": "Beekeepers using OpenClaw or Claude Code can install b.tree from ClawHub as the plugin @hannesoberreiter/btree. The Agent Keys settings now explain the MCP connection and premium requirement."
+        },
+        {
+          "title": "Wax Production Deletion Fix",
+          "description": "Deleting the last wax lot of a production in the wax warehouse now also deletes the production, and company import no longer fails after a wax lot was deleted."
+        },
+        {
+          "title": "Stronger Password Hashing",
+          "description": "Passwords are now stored using argon2id instead of SHA-512. Login works exactly as before."
+        },
+        {
+          "title": "Clearer Not Found Errors",
+          "description": "Users now see a 'not found' message instead of an unknown server error when a record or the active company does not exist."
+        },
+        {
+          "title": "Queens Without Hive in Virgin Table",
+          "description": "The queen table no longer shows queens without a hive in the 'inactive' and 'both' views; these queens appear only in the virgin table."
+        },
+        {
+          "title": "CSV Import Keeps Decimals",
+          "description": "The CSV import no longer sets missing rating and number columns to 1 and preserves decimal ratings such as 3.5."
+        },
+        {
+          "title": "Accurate Queen Move Dates",
+          "description": "Queens that were never in a hive, such as virgins or reserve queens, no longer show a move date in the queen table."
+        },
+        {
+          "title": "Cleaner Server Error Logs",
+          "description": "Server operators see error logs containing only actionable errors; expected 401/402 responses no longer appear with stack traces."
+        },
+        {
+          "title": "Detailed Pest Observation Logs",
+          "description": "Server operators can now diagnose failed pest-observation imports from logs that name the provider, URL, underlying cause, and stack trace; one failing provider no longer stops the others."
+        },
+        {
+          "title": "Unknown Tool Call Logging",
+          "description": "Server logs now record tool calls with unknown tool names to help diagnose integration issues."
+        }
+      ]
+    },
+    {
       "version": "Web app 7.15.0 · Server 7.17.0",
       "versions": [
         "btree-server-7.17.0",
@@ -5432,6 +5490,64 @@
     }
   ],
   "de": [
+    {
+      "version": "Web-App 7.16.0 · Server 7.18.0",
+      "versions": [
+        "btree-server-7.18.0",
+        "btree-client-7.16.0"
+      ],
+      "date": "2026-12-04",
+      "items": [
+        {
+          "title": "BeeBreed-Zuchtmodus",
+          "description": "Admins können den BeeBreed-Zuchtmodus unter Einstellungen > Zucht aktivieren. Das Kontrollformular zeigt dann fünf Zuchtbewertungen auf einer Skala von 1 bis 4, das Königinnenformular warnt bei Namen, die keine BeeBreed-Königinnen-Codes sind, und Erntetypen können BeeBreed-Ernteabschnitten zugeordnet werden."
+        },
+        {
+          "title": "Eingeschränkte Ansicht für Nur-Lese-Mitglieder",
+          "description": "Nur-Lese-Mitglieder einer Firma sehen WizBee, die Premium-Seite und den API-Link nicht mehr, und in der Mitgliederliste wird nur ihr eigener Eintrag angezeigt. Ihre eigenen Firmen bleiben unverändert."
+        },
+        {
+          "title": "b.tree Plugin für KI-Assistenten",
+          "description": "Imker, die OpenClaw oder Claude Code nutzen, können b.tree von ClawHub als Plugin @hannesoberreiter/btree installieren. Die Agent Keys-Einstellungen erklären jetzt die MCP-Verbindung und die Premium-Voraussetzung."
+        },
+        {
+          "title": "Korrektur beim Löschen der Wachsproduktion",
+          "description": "Wenn du das letzte Wachslos einer Produktion im Wachsbestand löschst, wird jetzt auch die Produktion gelöscht, und der Firmenimport schlägt nicht mehr fehl, nachdem ein Wachslos gelöscht wurde."
+        },
+        {
+          "title": "Stärkeres Passwort-Hashing",
+          "description": "Passwörter werden jetzt mit argon2id statt SHA-512 gespeichert. Der Login funktioniert genau wie bisher."
+        },
+        {
+          "title": "Klarere Nicht-gefunden-Fehler",
+          "description": "Du siehst jetzt eine „Nicht gefunden“-Meldung statt eines unbekannten Serverfehlers, wenn ein Datensatz oder die aktive Firma nicht existiert."
+        },
+        {
+          "title": "Königinnen ohne Stock in der Jungfern-Tabelle",
+          "description": "Die Königinnentabelle zeigt in den Ansichten „inaktiv“ und „beide“ keine Königinnen ohne Stock mehr; diese erscheinen nur noch in der Jungfern-Tabelle."
+        },
+        {
+          "title": "CSV-Import behält Dezimalstellen",
+          "description": "Der CSV-Import setzt fehlende Bewertungs- und Zahlenspalten nicht mehr auf 1 und behält Dezimalbewertungen wie 3,5 bei."
+        },
+        {
+          "title": "Genauere Umzugsdatums für Königinnen",
+          "description": "Königinnen, die nie in einem Stock waren, wie Jungfern- oder Reserveköniginnen, zeigen in der Königinnentabelle kein Umzugsdatum mehr an."
+        },
+        {
+          "title": "Übersichtlichere Server-Fehlerprotokolle",
+          "description": "Serverbetreiber sehen in den Fehlerprotokollen nur noch behebbare Fehler; erwartete 401/402-Antworten erscheinen nicht mehr mit Stacktraces."
+        },
+        {
+          "title": "Detaillierte Protokolle für Schädlingsbeobachtungen",
+          "description": "Serverbetreiber können fehlgeschlagene Importe von Schädlingsbeobachtungen anhand von Protokollen diagnostizieren, die Anbieter, URL, zugrundeliegende Ursache und Stacktrace nennen; ein fehlschlagender Anbieter stoppt die anderen nicht mehr."
+        },
+        {
+          "title": "Protokollierung unbekannter Tool-Aufrufe",
+          "description": "Die Serverprotokolle erfassen jetzt auch Tool-Aufrufe mit unbekannten Tool-Namen, um Integrationsprobleme zu diagnostizieren."
+        }
+      ]
+    },
     {
       "version": "Web-App 7.15.0 · Server 7.17.0",
       "versions": [
