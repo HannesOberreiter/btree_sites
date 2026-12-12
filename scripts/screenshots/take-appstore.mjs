@@ -8,8 +8,11 @@
 // web app with an iPhone or iPad user agent and the cookie of the iOS app.
 // Each screenshot is taken in English and German, for iPhone 6.9" (1320 x 2868)
 // and iPad 13" (2064 x 2752). Without names it takes all screenshots.
-// Images go to appstore-screenshots/<lang>/<device>-<number>-<name>.png. The
-// folder is not in Git; upload the images in App Store Connect.
+// Images go to <dir>/<locale>/<device>-<number>-<name>.png, with the App Store
+// locales en-GB and de-DE. <dir> is SHOTS_APPSTORE_DIR, or the Git-ignored
+// folder appstore-screenshots/. fastlane of the iOS app uploads the images from
+// btree/apps/ios/fastlane/screenshots:
+// SHOTS_APPSTORE_DIR=<btree checkout>/apps/ios/fastlane/screenshots node scripts/screenshots/take-appstore.mjs
 import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,9 +22,14 @@ import { chromium, devices } from 'playwright';
 import { APP_URL, DEMO, day, newAppContext, openDemo } from './demo.mjs';
 
 const OUT_DIR = path.resolve(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '../../appstore-screenshots',
+  process.env.SHOTS_APPSTORE_DIR ??
+    path.join(
+      path.dirname(fileURLToPath(import.meta.url)),
+      '../../appstore-screenshots',
+    ),
 );
+// App Store locale of each demo language.
+const LOCALES = { en: 'en-GB', de: 'de-DE' };
 
 // The iOS app adds PWAShell to the user agent (apps/ios/btree/WebView.swift).
 const DEVICES = {
@@ -144,7 +152,7 @@ async function takeShot(browser, shot, number, lang, device, demo) {
   await page.waitForTimeout(800);
   const file = path.join(
     OUT_DIR,
-    lang,
+    LOCALES[lang],
     `${device}-${String(number).padStart(2, '0')}-${shot.name}.png`,
   );
   await page.screenshot({ path: file });
@@ -155,7 +163,7 @@ async function takeShot(browser, shot, number, lang, device, demo) {
 const wanted = process.argv.slice(2);
 const browser = await chromium.launch();
 for (const lang of ['en', 'de']) {
-  mkdirSync(path.join(OUT_DIR, lang), { recursive: true });
+  mkdirSync(path.join(OUT_DIR, LOCALES[lang]), { recursive: true });
   const demo = await openDemo(lang);
   for (const [index, shot] of SHOTS.entries()) {
     if (wanted.length && !wanted.includes(shot.name)) {
