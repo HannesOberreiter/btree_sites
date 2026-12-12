@@ -20,3 +20,6 @@ Thumbs.db
 .idea/
 *.swp
 /videos/
+
+# App Store screenshots of scripts/screenshots/take-appstore.mjs
+/appstore-screenshots/
