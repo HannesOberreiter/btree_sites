@@ -1,6 +1,52 @@
 {
   "en": [
     {
+      "version": "Web app 7.17.0 · Server 7.19.0",
+      "versions": [
+        "btree-server-7.19.0",
+        "btree-client-7.17.0"
+      ],
+      "date": "2026-12-13",
+      "items": [
+        {
+          "title": "Try Demo Without Account",
+          "description": "The login page now includes a \"Try the demo without an account\" link that opens a captcha-protected demo page showing the app with read-only sample beekeeping data and a banner explaining the read-only mode."
+        },
+        {
+          "title": "Read-Only WizBee and Charts",
+          "description": "Read-only members now see WizBee in the menu as disabled with a note that it is not available, and can open apiary GTS and temperature charts like the forecast."
+        },
+        {
+          "title": "Generated Demo Companies",
+          "description": "The server now generates two demo companies with sample data including one queen rearing per year for the current and previous two years, rebuilt yearly."
+        },
+        {
+          "title": "Disabled Write Actions",
+          "description": "Read-only members now see buttons for adding, editing, deleting, and changing status greyed out with a hint that they are unavailable, instead of receiving an error message after clicking."
+        },
+        {
+          "title": "Batch Request Validation",
+          "description": "The apiary edit form now disables the \"Update (0)\" button when no entries are selected, preventing empty batch requests."
+        },
+        {
+          "title": "Scale Data Cleanup",
+          "description": "When a company or account is deleted, its hive scales and scale readings are now deleted immediately rather than by the daily cleanup."
+        },
+        {
+          "title": "Weight Mail Formatting",
+          "description": "Emails about significant hive scale weight changes now show the weight change rounded to two decimals along with the previous and current weights, and the weight line no longer appears as a quote."
+        },
+        {
+          "title": "iOS App Deep Links",
+          "description": "On iPhone, NFC tags, QR codes, and app.btree.at links now open directly in the b.tree app, and password autofill works within the app."
+        },
+        {
+          "title": "Install Prompt Description",
+          "description": "When installing b.tree to the home screen or as an app, browsers now show a short, current description instead of the previous marketing text."
+        }
+      ]
+    },
+    {
       "version": "Web app 7.16.0 · Server 7.18.0",
       "versions": [
         "btree-server-7.18.0",
@@ -5490,6 +5536,52 @@
     }
   ],
   "de": [
+    {
+      "version": "Web-App 7.17.0 · Server 7.19.0",
+      "versions": [
+        "btree-server-7.19.0",
+        "btree-client-7.17.0"
+      ],
+      "date": "2026-12-13",
+      "items": [
+        {
+          "title": "Demo ohne Konto ausprobieren",
+          "description": "Die Anmeldeseite enthält jetzt einen Link „Demo ohne Konto ausprobieren“, der eine captcha-geschützte Demoseite öffnet, die die App mit schreibgeschützten Beispieldaten zur Imkerei und einem Banner zeigt, das den schreibgeschützten Modus erklärt."
+        },
+        {
+          "title": "WizBee und Diagramme im schreibgeschützten Modus",
+          "description": "Mitglieder im schreibgeschützten Modus sehen WizBee jetzt im Menü als deaktiviert mit einem Hinweis, dass es nicht verfügbar ist, und können Stands-GTS- und Temperaturdiagramme wie die Vorhersage öffnen."
+        },
+        {
+          "title": "Generierte Demo-Firmen",
+          "description": "Der Server generiert jetzt zwei Demo-Firmen mit Beispieldaten, einschließlich einer Königinnenzucht pro Jahr für das aktuelle und die beiden vorherigen Jahre, jährlich neu aufgebaut."
+        },
+        {
+          "title": "Deaktivierte Schreibaktionen",
+          "description": "Mitglieder im schreibgeschützten Modus sehen jetzt Schaltflächen zum Hinzufügen, Bearbeiten, Löschen und Ändern des Status ausgegraut mit einem Hinweis, dass sie nicht verfügbar sind, anstatt nach dem Klicken eine Fehlermeldung zu erhalten."
+        },
+        {
+          "title": "Validierung von Batch-Anfragen",
+          "description": "Das Stands-Bearbeitungsformular deaktiviert jetzt die Schaltfläche „Aktualisieren (0)“, wenn keine Einträge ausgewählt sind, um leere Batch-Anfragen zu verhindern."
+        },
+        {
+          "title": "Bereinigung von Waagen-Daten",
+          "description": "Wenn eine Firma oder ein Konto gelöscht wird, werden jetzt ihre Stockwaagen und Waagen-Messwerte sofort gelöscht und nicht erst durch die tägliche Bereinigung."
+        },
+        {
+          "title": "Formatierung von Gewichts-E-Mails",
+          "description": "E-Mails über signifikante Gewichtsänderungen der Stockwaage zeigen jetzt die Gewichtsänderung auf zwei Dezimalstellen gerundet zusammen mit den vorherigen und aktuellen Gewichten, und die Gewichtszeile erscheint nicht mehr als Zitat."
+        },
+        {
+          "title": "iOS-App-Deep-Links",
+          "description": "Auf dem iPhone öffnen NFC-Tags, QR-Codes und app.btree.at-Links jetzt direkt in der b.tree-App, und die Passwort-Autovervollständigung funktioniert innerhalb der App."
+        },
+        {
+          "title": "Beschreibung der Installationsaufforderung",
+          "description": "Beim Installieren von b.tree auf dem Startbildschirm oder als App zeigen Browser jetzt eine kurze, aktuelle Beschreibung anstelle des bisherigen Marketingtextes."
+        }
+      ]
+    },
     {
       "version": "Web-App 7.16.0 · Server 7.18.0",
       "versions": [
