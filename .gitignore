@@ -21,5 +21,6 @@ Thumbs.db
 *.swp
 /videos/
 
-# App Store screenshots of scripts/screenshots/take-appstore.mjs
+# Store screenshots of scripts/screenshots/take-appstore.mjs
 /appstore-screenshots/
+/playstore-screenshots/
