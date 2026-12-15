@@ -22,7 +22,7 @@ The b.tree beekeeping application is a pure web solution and can be installed as
 #### Mobile store links
 
 - [Android Play Store](https://play.google.com/store/apps/details?id=com.bnative)
-- [iOS App Store](https://apps.apple.com/app/b-tree-beekeping-database/id1115267587)
+- [iOS App Store](https://apps.apple.com/app/id1115267587)
 
 ### Task is not visible in table
 
