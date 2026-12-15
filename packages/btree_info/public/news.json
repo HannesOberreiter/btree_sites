@@ -1,6 +1,23 @@
 {
   "en": [
     {
+      "version": "Web app 7.17.1",
+      "versions": [
+        "btree-client-7.17.1"
+      ],
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "Calendar Screen Reader Support",
+          "description": "Screen readers now read the calendar month, week, and months views as a table and step through the events of a day one at a time."
+        },
+        {
+          "title": "Pest Identification PDF on Mobile",
+          "description": "On phones and tablets, the identification tab of the Asian hornet and small hive beetle maps now shows an \"Open PDF\" button instead of staying empty."
+        }
+      ]
+    },
+    {
       "version": "Web app 7.17.0 · Server 7.19.0",
       "versions": [
         "btree-server-7.19.0",
@@ -5536,6 +5553,23 @@
     }
   ],
   "de": [
+    {
+      "version": "Web-App 7.17.1",
+      "versions": [
+        "btree-client-7.17.1"
+      ],
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "Screenreader-Unterstützung für den Kalender",
+          "description": "Screenreader lesen jetzt die Monats-, Wochen- und Tagesansichten des Kalenders als Tabelle und gehen die Ereignisse eines Tages einzeln durch."
+        },
+        {
+          "title": "PDF zur Schädlingsidentifikation auf Mobilgeräten",
+          "description": "Auf Handys und Tablets zeigt der Identifikations-Tab der Karten von Asiatischer Hornisse und Kleinem Bienenstockkäfer jetzt einen „PDF öffnen“-Button, statt leer zu bleiben."
+        }
+      ]
+    },
     {
       "version": "Web-App 7.17.0 · Server 7.19.0",
       "versions": [
