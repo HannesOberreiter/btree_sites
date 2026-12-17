@@ -19,7 +19,7 @@ Videoerklärung: [b.tree - Tutorial - Agent API und MCP (Premium) - Deutsch](htt
 
 - **Imkerei in natürlicher Sprache** — Bitte deine KI „erstelle einen Fütterungseintrag für alle Völker am Waldstand“ und es funktioniert einfach
 - **Automatisierung** — Erstelle Workflows, die automatisch Kontrollen protokollieren, Behandlungen planen oder Erntedaten analysieren
-- **Zugriff auf 40+ Werkzeuge** — Dein KI-Agent kann erstellen, lesen, aktualisieren und löschen: Fütterungen, Behandlungen, Ernten, Kontrollen, Todos, Kosten, Statistiken, Wetter und mehr, dazu eine Königinnenliste mit Geburtsdatum (nur lesend, z. B. um Völker mit einer Königin aus 2024 zu finden)
+- **Zugriff auf 40+ Werkzeuge** — Dein KI-Agent kann erstellen, lesen, aktualisieren und löschen: Fütterungen, Behandlungen, Ernten, Kontrollen, Todos, Kosten, Statistiken, Wetter und mehr. Dein Agent kann auch Königinnen mit Geburtsdatum auflisten (z. B. um Völker mit einer Königin aus 2024 zu finden), Königinnen anlegen und ihre Markierung, ihren Status, ihr Volk und ihre Tags bearbeiten
 - **OpenAPI Discovery** — Dein Agent kann alle verfügbaren Endpunkte und deren Schemas automatisch erkennen
 - **Sicher** — API-Schlüssel werden mit SHA-256 gehasht, pro Benutzer, mit optionalem Ablaufdatum
 
