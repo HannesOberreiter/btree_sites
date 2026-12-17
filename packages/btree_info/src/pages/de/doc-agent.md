@@ -160,6 +160,7 @@ Anstatt einen Custom GPT oder einen eigenen Agenten zu erstellen, kannst du den 
 - **Sprachgesteuerte Imkerei** — „Hey Claude, protokolliere eine Fütterung mit 3:2 Zuckerwasser für alle Völker am Wiesenstand“
 - **Automatische Berichte** — Lass deinen Agenten wöchentliche Zusammenfassungen von Behandlungen und Kontrollen erstellen
 - **Wiederkehrende Aufgaben** — Richte Agenten ein, die saisonale Fütterungs- oder Behandlungspläne erstellen
+- **Tags vergeben** — „Markiere alle Völker am Wiesenstand mit ‚Zuchtlinie A‘“: Agenten lesen deine Tags mit `listTags` und vergeben sie an Bienenstände, Völker und Aufgaben
 - **Wetterbasierte Verwaltung** — Agenten können das Standwetter prüfen, bevor sie Maßnahmen vorschlagen
 - **Plattformübergreifend** — Funktioniert mit jedem KI-Agenten, der HTTP-Tool-Aufrufe unterstützt
 
