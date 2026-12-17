@@ -15,6 +15,7 @@ b.tree ist eine digitale Stockkarte für Imkerinnen und Imker, die am Stand schn
 - **Eine Seite pro Volk:** Die Stockseite zeigt alle Aufgaben eines Jahres mit Stand und aktueller Königin: Kontrollen, Fütterungen, Behandlungen und Ernten. Öffne einen Eintrag, um Details und Notizen zu sehen.
 - **Schnell erfassen mit dem Quicktool:** Wähle einen Stand und b.tree wählt alle seine Völker aus. Ein Speichern erstellt für jedes Volk einen Eintrag. Bei Fütterungen, Behandlungen und Ernten kannst du eine Gesamtmenge eingeben, die b.tree auf die Völker aufteilt.
 - **Deine eigenen Felder:** Du wählst, welche Felder das Kontrollformular zeigt, zum Beispiel Königin gesehen, Stifte, Weiselzellen, Bewertungen, Rahmen, Varroa und Stärke. Auch die Kontrolltypen legst du selbst fest.
+- **Tags neben der Notiz:** Markiere Völker, Königinnen und Aufgaben mit eigenen Tags, zum Beispiel „Schwarm“ oder „Zuchtlinie A“, und filtere die Tabellen danach.
 - **Tabellen für viele Völker:** Alle Kontrollen deiner Imkerei stehen in einer Tabelle. Sortiere, filtere und vergleiche sie und exportiere sie als CSV.
 - **Zum Ausdrucken:** Drucke für jedes Volk eine Jahresübersicht aller Aufgaben.
 - **Am Stand:** b.tree läuft im Browser deines Handys und lässt sich als App installieren. QR-Codes und NFC-Tags (Android) öffnen die Seite eines Volkes direkt.
@@ -51,6 +52,7 @@ Alle Kontrollen in einer Tabelle, die neuesten zuerst:
 
 - [Erste Schritte](/de/doc-first-steps/#neue-aufgaben--quicktool): Quicktool, Felder und Optionen
 - [Stockdaten drucken](/de/doc-first-steps/#stockdaten-drucken)
+- [Tags](/de/doc-first-steps/#tags)
 - [Alle Funktionen](/de/features/)
 
 ## Häufige Fragen
@@ -70,6 +72,10 @@ Ja. Füge in den Unternehmenseinstellungen weitere Benutzer zu deiner Imkerei hi
 ### Funktioniert b.tree ohne Internetverbindung?
 
 Nein. b.tree braucht eine Internetverbindung.
+
+### Kann ich Völker und Aufgaben mit eigenen Schlagwörtern gruppieren?
+
+Ja. Lege in den Einstellungen Tags an, zum Beispiel „Schwarm“, „verkauft“ oder „Zuchtlinie A“, und vergib sie an Bienenstände, Völker, Königinnen, Fütterungen, Behandlungen und Kontrollen. Die Tabellen zeigen die Tags und lassen sich danach filtern.
 
 ### Kann ich meine Stockkarten exportieren?
 

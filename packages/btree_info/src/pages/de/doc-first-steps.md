@@ -27,6 +27,16 @@ Wenn du einen Typ als Favorit festlegst, wird er in deinem Auswahlmenü an erste
 
 Der nächste Schritt besteht darin, die Felder auszuwählen, die du beim Hinzufügen neuer Aufgaben verwenden möchtest. Du kannst sie in den Optionen [/setting/field](https://app.btree.at/setting/field) benutzerspezifisch auswählen. Das bedeutet, dass jeder Benutzer in deinem Betrieb diese Felder für sich selbst einstellen muss.
 
+### Tags
+
+Tags sind kurze Schlagwörter, z. B. „Schwarm“, „verkauft“ oder „Zuchtlinie A“, die du neben der Notiz zu Bienenständen, Völkern, Königinnen, Fütterungen, Behandlungen und Kontrollen hinzufügst. Admins legen sie in den Einstellungen unter [Tags](https://app.btree.at/setting/tag) an. Jeder Tag hat einen Namen, eine optionale Farbe und „Gilt für“, das festlegt, welche Einträge ihn verwenden können.
+
+- **Tags vergeben:** Die Formulare für Bienenstände, Völker, Königinnen, Fütterungen, Behandlungen und Kontrollen haben unter der Notiz ein Tags-Feld. Wenn du mehrere Einträge auf einmal bearbeitest und sie verschiedene Tags haben, bleibt das Feld leer, und die Einträge behalten ihre Tags, bis du das Feld änderst.
+- **Tags sehen:** Tags erscheinen als farbige Etiketten in den Tabellen, auf der Seite eines Volks und auf der Seite eines Bienenstands. Wenn die Tabellen sie nicht zeigen, schalte die Spalte Tags in der Spaltenauswahl ein.
+- **Nach Tags filtern:** Die Filter der Tabellen für Völker, Königinnen, Fütterungen, Behandlungen und Kontrollen haben einen Tag-Filter.
+- **Inaktive und gelöschte Tags:** Ein inaktiver Tag bleibt bei seinen Einträgen, du kannst ihn aber keinen neuen Einträgen hinzufügen. Wenn du einen Tag löschst, wird er von allen Einträgen entfernt. Das lässt sich nicht rückgängig machen. Wenn du eine Art von Eintrag aus „Gilt für“ entfernst, wird der Tag von diesen Einträgen entfernt.
+- **Feld ausblenden:** Wenn du keine Tags verwendest, schalte das Tags-Feld unter [Felder](https://app.btree.at/setting/field) aus. Die Einträge behalten ihre Tags.
+
 ### Bienenstände
 
 Ein Stand ist der Ort, an dem die Völker dauerhaft oder als Wanderimker nur für einen bestimmten Zeitraum stehen. Das Anlegen von Ständen ist der beste nächste Schritt zur Einrichtung der b.tree Software. Das geht am besten über unsere interaktive Bienenstandkarte [/map/apiary](https://app.btree.at/map/apiary). Auf dieser Karte kannst du mit einem Doppelklick an beliebiger Stelle einen neuen Bienenstand anlegen oder per Drag and Drop kannst du bestehende Standorte verschieben, wenn du damit nicht zufrieden bist. Es ist auch möglich, die Längen- und Breitengrade manuell zu bearbeiten. Wenn du eine Liste deiner Standorte hast, ist es vielleicht einfacher, deine Bienenstände in der Bienenstandstabelle [/table/apiary](https://app.btree.at/table/apiary) zu erstellen. Auf der Karte hast du eine Schaltfläche, um die Standorte deiner Stände zu drucken, einen Schieberegler, um den Flugradius der Bienen festzulegen, und mit dem Augensymbol kannst du inaktive Stände einblenden.

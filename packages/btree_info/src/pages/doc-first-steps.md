@@ -27,6 +27,16 @@ If you set a type as favourite, it will be sorted first in your selection menu. 
 
 The next step would be to select the fields you want to use when adding new tasks. You can select them on a per-user basis in the options [/setting/field](https://app.btree.at/setting/field). This means that every user in your operation needs to set them for themselves.
 
+### Tags
+
+Tags are short labels, for example "swarm", "sold" or "breeding line A", that you add to apiaries, hives, queens, feedings, treatments and checkups next to the note. Admins create them in the settings under [Tags](https://app.btree.at/setting/tag). Each tag has a name, an optional colour and "Applies to", which sets the records that can use it.
+
+- **Add tags:** The forms of apiaries, hives, queens, feedings, treatments and checkups have a tags field below the note. If you edit several records at once and they have different tags, the field stays empty and the records keep their tags until you change the field.
+- **See tags:** Tags show as coloured labels in the tables, on the hive page and on the apiary page. If the tables don't show them, turn on the Tags column in the column selection.
+- **Filter by tag:** The filters of the hive, queen, feeding, treatment and checkup tables have a tag filter.
+- **Inactive and deleted tags:** An inactive tag stays on its records, but you can't add it to new ones. Deleting a tag removes it from all records and can't be undone. If you remove a record type from "Applies to", the tag is removed from these records.
+- **Hide the field:** If you don't use tags, turn off the tags field under [Fields](https://app.btree.at/setting/field). The records keep their tags.
+
 ### Apiaries
 
 An apiary is the location where your colonies are permanently or, as a migratory beekeeper, only for a period of time. To create apiaries is the best next step to set up your application. This can be done best via our interactive apiary map [/map/apiary](https://app.btree.at/map/apiary). On this map, you can double-click anywhere to create a new apiary at that location; via drag and drop, you can move locations if you are not satisfied with them. It is also possible to edit the latitude and longitude manually. If you have a list of your locations, it may be easier to create your apiaries in the apiary table [/table/apiary](https://app.btree.at/table/apiary). On the map you have a button to print your apiary locations, a slider to define the bee flight radius and with the eye symbol you can toggle inactive apiaries.
