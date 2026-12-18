@@ -17,7 +17,7 @@ b.tree ist eine digitale Stockkarte für Imkerinnen und Imker, die am Stand schn
 - **Deine eigenen Felder:** Du wählst, welche Felder das Kontrollformular zeigt, zum Beispiel Königin gesehen, Stifte, Weiselzellen, Bewertungen, Rahmen, Varroa und Stärke. Auch die Kontrolltypen legst du selbst fest.
 - **Tabellen für viele Völker:** Alle Kontrollen deiner Imkerei stehen in einer Tabelle. Sortiere, filtere und vergleiche sie und exportiere sie als CSV.
 - **Zum Ausdrucken:** Drucke für jedes Volk eine Jahresübersicht aller Aufgaben.
-- **Am Stand:** b.tree läuft im Browser deines Handys und lässt sich als App installieren. QR-Codes und NFC-Tags (Android) öffnen die Seite eines Volkes direkt.
+- **Am Stand:** b.tree läuft im Browser deines Handys und lässt sich als App installieren. QR-Codes und NFC-Tags (Android, iPhone-App) öffnen die Seite eines Volkes direkt.
 
 ## Screenshots
 

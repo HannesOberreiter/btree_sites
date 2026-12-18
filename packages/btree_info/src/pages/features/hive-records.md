@@ -17,7 +17,7 @@ b.tree is a digital hive record for beekeepers who want to record fast in the ap
 - **Your own fields:** You choose which fields the inspection form shows, for example queen seen, eggs, queen cells, ratings, frames, varroa and strength. You also define your own inspection types.
 - **Tables for many colonies:** All inspections of your operation are in one table. Sort, filter and compare them, and export them as CSV.
 - **Printable:** Print a yearly overview of all tasks for each hive.
-- **In the apiary:** b.tree runs in the browser of your phone and can be installed as an app. QR codes and NFC tags (Android) open the page of a hive directly.
+- **In the apiary:** b.tree runs in the browser of your phone and can be installed as an app. QR codes and NFC tags (Android, iPhone app) open the page of a hive directly.
 
 ## Screenshots
 

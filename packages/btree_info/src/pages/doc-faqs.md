@@ -52,6 +52,8 @@ You can find the current browser support at the following link: [caniuse.com/mdn
 
 As with the speech recognition, the NFC is limited by browser support. You will get a warning if you try to activate NFC if your browser does not support it.
 
+On an iPhone, use the b.tree app from the App Store. The app reads and writes NFC tags. Safari and the other browsers on iOS do not support NFC, and iPads have no NFC.
+
 You can find the current browser support at the following link: [caniuse.com/webnfc](https://caniuse.com/webnfc)
 
 As an alternative, you can use any NFC app on Google Play Store or iOS App Store and simply write the links on it. At least Android should read NFCs without any open app if you activate the option. The NFC tags themselves you can buy in most online tech stores and should not be too expensive.
@@ -59,6 +61,8 @@ As an alternative, you can use any NFC app on Google Play Store or iOS App Store
 ### How to use NFC or the QR scanner
 
 Both NFC and QR code scanner are meant to help you work faster in the field. The simplest function is a redirect to the page you save to the NFC tag or QR code. More advanced is the usage of the hive URL. If you save, for example, the URL of a specific hive on the tag, e.g. `https://app.btree.at/detail/hive/[hive_id]`, and are on a page with a hive dropdown, e.g. the Quicktool or when creating a new movement, the scanner will automatically select the scanned hive in the dropdown. As a real example, you go to your apiary "A" and load twenty hives on your trailer to move them to your apiary "B". After loading you open the b.tree app, select new movement [/new/movement](https://app.btree.at/new/movement), select the apiary "B" you want to move to and then scan your twenty hives on your trailer with the NFC tag or with the QR code.
+
+In the b.tree app on an iPhone, iOS shows a scan window. The window stays open for 60 seconds, so you can scan many hives in a row.
 
 #### Export NFC
 

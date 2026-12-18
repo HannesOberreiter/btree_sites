@@ -54,6 +54,8 @@ Anmerkung: Safari wurde zurzeit ausgelassen, da gewisse Funktionen nur mit Fehle
 
 Wie bei der Spracherkennung ist auch NFC durch die Browserunterstützung eingeschränkt. Du wirst eine Warnung erhalten, wenn du versuchst, NFC zu aktivieren, wenn dein Browser dies nicht unterstützt.
 
+Auf dem iPhone verwendest du die b.tree App aus dem App Store. Die App liest und beschreibt NFC-Tags. Safari und die anderen Browser auf iOS unterstützen NFC nicht, und iPads haben kein NFC.
+
 Die aktuelle Browserunterstützung findest du unter folgendem Link: [caniuse.com/webnfc](https://caniuse.com/webnfc)
 
 Alternativ kann man auch eine beliebige NFC-App aus dem Google PlayStore oder iOS AppStore verwenden. Zumindest Android sollte NFCs auch ohne geöffnete App lesen, wenn du die Option aktivierst. Die NFC-Tags selbst kannst du in vielen Online-Shops kaufen, und sie sind im Allgemeinen sehr günstig.
@@ -61,6 +63,8 @@ Alternativ kann man auch eine beliebige NFC-App aus dem Google PlayStore oder iO
 ### So verwendest du NFC oder den QR-Scanner
 
 Sowohl der NFC- als auch der QR-Code-Scanner sollen dir dabei helfen, schneller im Feld am Bienenstand zu arbeiten. Die einfachste Funktion ist eine Weiterleitung zu der Seite, die du auf dem NFC-Tag oder QR-Code gespeichert hast. Die mehr fortgeschrittene Anwendung ist die Verwendung der Bienenstock-URL, wenn du z. B. die URL zu einem bestimmten Stock auf dem Tag speicherst, z. B. `https://app.btree.at/detail/hive/[hive_id]`, und dich auf einer Seite mit einem Stock-Dropdown/Auswahl befindest, z. B. im QuickTool oder beim Erstellen einer neuen Wanderung, wählt das System nach dem Scannen automatisch den Bienenstock in der Auswahlliste aus. Ein konkretes Beispiel: Du gehst zu deinem Bienenstand "A" und lädst zwanzig Bienenstöcke auf deinen Anhänger, um diese zum Bienenstand "B" zu transportieren. Nach dem Beladen öffnet man die b.tree Imkerei-App, wählt eine neue Wanderung [/new/movement](https://app.btree.at/new/movement) und scannt dann die zwanzig Bienenstöcke auf dem Anhänger mit dem NFC-Tag oder mit dem QR-Code. Dadurch sind alle 20 Stöcke ausgewählt und man muss nur noch abspeichern. Besonders bei sehr vielen Bienenstöcken ist die Auswahl um einiges schneller als die händische Selektion.
+
+In der b.tree App auf dem iPhone zeigt iOS ein Scan-Fenster. Das Fenster bleibt 60 Sekunden offen, so kannst du viele Stöcke hintereinander scannen.
 
 #### NFC exportieren
 
