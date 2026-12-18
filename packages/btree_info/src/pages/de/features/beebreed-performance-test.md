@@ -15,8 +15,8 @@ Mit dem Zuchtmodus sammelt b.tree diese Werte pro Königin und Prüfjahr und ers
 - **Zuchtmodus:** Ein Admin der Imkerei wählt BeeBreed in den [Einstellungen des Zuchtmodus](https://app.btree.at/setting/breeding). Alle Mitglieder sehen dann die fünf Zuchtbewertungen im Kontrollformular: Sanftmut, Wabensitz, Schwarm, Volksstärke und Frühjahrsentwicklung. Die Bewertungsskala geht von 1 (schlechteste) bis 4 (beste). Die eigenen Feldeinstellungen der Mitglieder gelten wieder, wenn der Modus aus ist.
 - **Königinnen-Code:** Der Name der Königin ist der BeeBreed-Königinnen-Code, zum Beispiel `DE-44-101-1-2025` (Land, Landesverband, Züchter, Nummer, Geburtsjahr). Das Königinnen-Formular zeigt eine Warnung, wenn ein Name ein anderes Format hat.
 - **Ernteabschnitte:** Jede Ernteart kommt in einen Ernteabschnitt: Frühtracht (`TEIL1`), Sommertracht (`TEIL2`), Spättracht (`TEIL3`) oder Vorrat (`VORRAT`). Die Menge zählt als kg.
-- **Werte pro Königin:** Die [Seite Leistungsprüfung](https://app.btree.at/performance-test) zeigt die Königinnen, die vor dem Prüfjahr geboren wurden und im Prüfjahr in einem Volk waren. Eine Kontrolle oder Ernte zählt für die Königin, die an diesem Tag im Volk war, auch wenn die Königin das Volk gewechselt hat. Nur erledigte Kontrollen und Ernten zählen. Die Bewertungen sind der Mittelwert des Jahres. Beim Schwarm zählt der niedrigste Wert, weil 1 der schlechteste Wert ist.
-- **Vorschau mit Warnungen:** Jede Zeile zeigt eine Warnung, wenn der Name kein Königinnen-Code ist, wenn die Königin keine Bewertungen hat, wenn eine Bewertung über 4 liegt, wenn die Königin nicht das ganze Jahr in einem Volk war oder wenn eine Ernteart keinen Abschnitt hat.
+- **Werte pro Königin:** Die [Seite Leistungsprüfung](https://app.btree.at/performance-test) zeigt die Königinnen eines Jahrgangs, die im Prüfjahr in einem Volk waren. Ohne Auswahl sind das die Königinnen in ihrem ersten Prüfjahr (geboren im Jahr vor dem Prüfjahr). Im Feld „Jahrgang“ kannst du das zweite Prüfjahr oder alle Jahrgänge wählen. Ein Suchfeld filtert nach Königin, Volk und Stand. Eine Kontrolle oder Ernte zählt für die Königin, die an diesem Tag im Volk war, auch wenn die Königin das Volk gewechselt hat. Nur erledigte Kontrollen und Ernten zählen. Die Bewertungen sind der Mittelwert des Jahres. Beim Schwarm zählt der niedrigste Wert, weil 1 der schlechteste Wert ist.
+- **Vorschau mit Warnungen:** Jede Zeile zeigt eine kurze Warnung, wenn der Name kein Königinnen-Code ist, wenn die Königin in einem späteren Prüfjahr ist, wenn die Königin keine Bewertungen hat, wenn eine Bewertung über 4 liegt, wenn die Königin nicht das ganze Jahr in einem Volk war oder wenn eine Ernteart keinen Abschnitt hat. Der ganze Text erscheint, wenn du mit der Maus darauf zeigst.
 - **CSV für BeeBreed:** Wähle die Königinnen aus und lade die CSV-Datei herunter. Lade die Datei in BeeBreed hoch. Die Datei enthält nur die Spalten mit Daten.
 
 ## Aktuelle Grenzen
@@ -25,7 +25,7 @@ Die BeeBreed-Unterstützung ist vorerst einfach. Sie deckt die Jahreswerte eines
 
 - **Königinnen müssen in BeeBreed angelegt sein:** Die Datei ändert nur Königinnen, die schon in BeeBreed sind. Lege jede Königin mit Abstammung und Paarung vor dem Hochladen in BeeBreed an. b.tree schickt keine Abstammung, keine Paarungsart und keine Standnummer.
 - **Leere Werte löschen:** BeeBreed löscht einen gespeicherten Wert, wenn die Zelle in der Datei leer ist. Die Vorschau warnt, wenn eine Spalte nur für einige der ausgewählten Königinnen Werte hat, damit du die anderen Königinnen aus der Datei nehmen kannst.
-- **Weitere Prüfjahre:** Königinnen in einem späteren Prüfjahr stehen in der Liste, sind aber für die Datei nicht ausgewählt. BeeBreed nimmt weitere Prüfjahre nur mit der höchsten Expertenstufe an.
+- **Weitere Prüfjahre:** Königinnen in einem späteren Prüfjahr erscheinen mit dem Jahrgang des zweiten Prüfjahres oder mit allen Jahrgängen. Sie sind für die Datei nicht ausgewählt. BeeBreed nimmt weitere Prüfjahre nur mit der höchsten Expertenstufe an.
 - **Kein Futterabzug:** `VORRAT` ist die Summe der Vorratsernten. b.tree zieht das Futter nicht ab.
 - **Kein Stockkartenimport:** b.tree exportiert keine einzelnen Durchsichten, keine Varroa-Zählungen und keine Winterfestigkeit.
 - **Keine anderen Zuchtsysteme:** Nur BeeBreed wird unterstützt. BeeData von Biene Österreich nicht.
@@ -67,7 +67,7 @@ Ja. BeeBreed überschreibt die Werte der Königin und des Prüfjahres. Ein zweit
 
 ### Welche Königinnen sind im Export?
 
-Die Königinnen, die vor dem Prüfjahr geboren wurden und im Prüfjahr in einem Volk waren. Königinnen in einem späteren Prüfjahr stehen mit einem Hinweis in der Vorschau, sind aber für die Datei nicht ausgewählt. Wähle sie nur aus, wenn sie in einer weiteren Leistungsprüfung sind. Königinnen, deren Name kein gültiger Königinnen-Code ist, stehen in der Vorschau, sind aber für die Datei nicht ausgewählt.
+Die Königinnen des gewählten Jahrgangs, die im Prüfjahr in einem Volk waren. Ohne Auswahl zeigt die Liste die Königinnen in ihrem ersten Prüfjahr. Königinnen in einem späteren Prüfjahr erscheinen mit dem Jahrgang des zweiten Prüfjahres oder mit allen Jahrgängen. Sie haben einen Hinweis und sind für die Datei nicht ausgewählt. Wähle sie nur aus, wenn sie in einer weiteren Leistungsprüfung sind. Königinnen, deren Name kein gültiger Königinnen-Code ist, stehen in der Vorschau, sind aber für die Datei nicht ausgewählt.
 
 ### Kann ich in derselben Imkerei auch Königinnen außerhalb des Zuchtprogramms führen?
 
