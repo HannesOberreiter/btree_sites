@@ -535,3 +535,66 @@ export async function newAppContext(browser, demo, options, storage = {}) {
   );
   return context;
 }
+
+// Breeding mode BeeBreed for the performance test screenshots. Maps the two
+// harvest types to the harvest sections, gives the forest hives A02 to A06 a
+// queen with a BeeBreed code (born in the year before the season) and adds the
+// breeding ratings to the checkups on the scale 1 to 4. Run it after the other
+// screenshots: the breeding mode changes the rating scale of the company, and
+// the SQL update changes the checkups. Restart the app to load fresh data.
+export function setupBreeding(demo) {
+  const t = DEMO[demo.lang];
+  return withApi(async (api) => {
+    await call(api, 'PATCH', 'company', { breeding_system: 'beebreed' });
+    const harvestTypes = await optionIds(api, 'harvest_types');
+    for (const [name, section] of [
+      [t.harvest[0], 'early'],
+      [t.harvest[1], 'summer'],
+    ]) {
+      await call(api, 'PATCH', 'option/harvest_types', {
+        ids: [harvestTypes[name]],
+        data: { breeding_section: section },
+      });
+    }
+
+    const birthYear = SEASON - 1;
+    const queens = (await call(api, 'GET', 'queen?limit=50')).results;
+    const hives = (
+      await call(api, 'GET', 'hive?limit=50&order=name&direction=asc')
+    ).results;
+    const races = await optionIds(api, 'queen_races');
+    const matings = await optionIds(api, 'queen_matings');
+    for (const [index, name] of ['A02', 'A03', 'A04', 'A05', 'A06'].entries()) {
+      const code = `AT-5-101-${index + 1}-${birthYear}`;
+      if (queens.some((queen) => queen.name === code)) continue;
+      await call(api, 'POST', 'queen', {
+        name: code,
+        hive_id: hives.find((hive) => hive.name === name).id,
+        date: `${birthYear}-06-${String(index + 10).padStart(2, '0')}`,
+        move_date: `${birthYear}-07-01`,
+        mark_colour: t.colours[birthYear % 5],
+        race_id: races['A.m.Carnica'] ?? races['A.m.Mellifera'],
+        mating_id: matings[t.mating],
+        modus: true,
+      });
+    }
+
+    // Ratings on the scale 1 to 4 and harvest amounts that differ from hive
+    // to hive. The values are absolute, so a second run gives the same data.
+    // Colony strength from the strength of the checkup, spring development
+    // only in spring.
+    const companyId = Number(demo.company.id);
+    sql(`update checkups set
+      temper = if(temper is null, null,
+        greatest(1, 4 - (hive_id % 3) * 0.5 - if(month(date) = 5, 0.5, 0))),
+      calm_comb = if(calm_comb is null, null,
+        greatest(1, 4 - (hive_id % 2) * 0.5 - if(month(date) = 7, 0.5, 0))),
+      colony_strength = least(greatest(strong, 1), 4),
+      spring_development = if(month(date) <= 5, least(greatest(strong, 1), 4), null)
+      where user_id = ${companyId}`);
+    sql(`update harvests set
+      amount = if(type_id = ${Number(harvestTypes[t.harvest[0]])}, 14, 18)
+        + (hive_id % 4) * 1.5 - (hive_id % 3) * 2
+      where user_id = ${companyId}`);
+  });
+}

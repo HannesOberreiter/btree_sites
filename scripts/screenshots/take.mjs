@@ -14,7 +14,15 @@ import { fileURLToPath } from 'node:url';
 
 import { chromium } from 'playwright';
 
-import { APP_URL, DEMO, SIZES, day, newAppContext, openDemo } from './demo.mjs';
+import {
+  APP_URL,
+  DEMO,
+  SIZES,
+  day,
+  newAppContext,
+  openDemo,
+  setupBreeding,
+} from './demo.mjs';
 
 const OUT_DIR = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -117,6 +125,32 @@ const SHOTS = [
       ],
     },
   },
+  // Breeding shots last: setupBreeding switches on the breeding mode.
+  {
+    name: 'breeding-setting',
+    route: () => '/setting/breeding',
+    sizes: ['desktop'],
+    setup: setupBreeding,
+  },
+  {
+    name: 'performance-test',
+    route: () => '/performance-test',
+    sizes: ['desktop'],
+    setup: setupBreeding,
+    // Test year = the demo season. The table has many columns: a wider
+    // window without the drawer shows all of them.
+    prepare: async (page) => {
+      await page.setViewportSize({ width: 2080, height: 600 });
+      await page.locator('.q-header .q-btn').first().click();
+      const season = day('01-01').slice(0, 4);
+      await page.locator('[data-cy="performance-test-year"] .q-field').click();
+      await page.locator('.q-menu .q-item').filter({ hasText: season }).click();
+      await page
+        .locator('[data-cy="performance-test-table"] tbody tr')
+        .first()
+        .waitFor();
+    },
+  },
 ];
 
 async function takeShot(browser, shot, lang, size, demo) {
@@ -143,6 +177,9 @@ const browser = await chromium.launch();
 for (const lang of ['en', 'de']) {
   const demo = await openDemo(lang);
   for (const shot of shots) {
+    if (shot.setup) {
+      await shot.setup(demo);
+    }
     for (const size of shot.sizes ?? Object.keys(SIZES)) {
       console.log(
         path.relative(
