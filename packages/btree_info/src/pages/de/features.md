@@ -68,9 +68,9 @@ Nutze responsive Statistiken für Ernten, Fütterungen, Behandlungen, Varroa-Dat
 
 Videoerklärung: [b.tree - Tutorial - Statistiken (Premium) - Deutsch](https://www.btree.tv/de/watch/statistics/)
 
-### NFC-Tag-Scanning auf Android
+### NFC-Tag-Scanning auf Android und iPhone
 
-NFC-Tag-Scanning kann die Arbeit am Bienenstand beschleunigen, indem physische Bienenvölker direkt mit digitalen Datensätzen verknüpft werden. Diese Funktion ist nur auf Android-Geräten mit Browser-Unterstützung für Web NFC verfügbar.
+NFC-Tag-Scanning kann die Arbeit am Bienenstand beschleunigen, indem physische Bienenvölker direkt mit digitalen Datensätzen verknüpft werden. Diese Funktion ist auf Android-Geräten mit Browser-Unterstützung für Web NFC und auf iPhones in der b.tree App aus dem App Store verfügbar.
 
 ### Cloud-Zugriff für mehrere Benutzer
 

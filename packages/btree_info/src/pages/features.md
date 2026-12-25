@@ -68,9 +68,9 @@ Use responsive statistics to compare harvests, feedings, treatments, varroa data
 
 Video explanation: [b.tree - Tutorial - Statistics (Premium) - English](https://www.btree.tv/watch/statistics/)
 
-### NFC tag scanning on Android
+### NFC tag scanning on Android and iPhone
 
-NFC tag scanning can speed up work at the apiary by linking physical hives to their digital records. This feature is only available on Android devices with browser support for Web NFC.
+NFC tag scanning can speed up work at the apiary by linking physical hives to their digital records. This feature is available on Android devices with browser support for Web NFC, and on iPhones in the b.tree app from the App Store.
 
 ### Multi-user cloud access
 

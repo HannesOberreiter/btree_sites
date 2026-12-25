@@ -31,7 +31,7 @@
 
 ### Technology Features
 - Progressive Web Application (PWA) for app-like experience
-- NFC tag reading support (Chrome browser on laptop/Android)
+- NFC tag reading and writing (Chrome browser on Android, b.tree app from the App Store on iPhone)
 - Speech recognition capabilities (Chrome browser on laptop/Android)
 - No offline mode - requires internet connection
 
