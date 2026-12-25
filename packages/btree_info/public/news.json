@@ -1,6 +1,52 @@
 {
   "en": [
     {
+      "version": "Web app 7.18.0 · Server 7.20.0",
+      "versions": [
+        "btree-server-7.20.0",
+        "btree-client-7.18.0"
+      ],
+      "date": "2026-12-25",
+      "items": [
+        {
+          "title": "BeeBreed Performance Test Export",
+          "description": "With the BeeBreed breeding mode, a new Performance test page under Queens shows each queen's performance values for a test year and downloads a CSV file for BeeBreed data import."
+        },
+        {
+          "title": "AI Agent Queen Management",
+          "description": "WizBee and connected AI agents can now create queens and edit their details such as name, mark colour, birth date, race, mating, status, hive and tags."
+        },
+        {
+          "title": "Performance Test Filters",
+          "description": "The Performance test page now filters queens by birth year, shows warnings as short labels with full text on hover, and includes a search field. Info boxes across the app are easier to read in light mode."
+        },
+        {
+          "title": "Custom Tags for Records",
+          "description": "Create your own tags under Settings and attach them to apiaries, hives, queens, feedings, treatments and checkups. Tags appear as coloured chips and can filter the hive, queen and task lists."
+        },
+        {
+          "title": "Stronger Account Security",
+          "description": "Changing your email or password now requires your current password, passwords must have at least 8 characters, and changing your password logs out all other devices. A new button in Settings lets you log out all other sessions."
+        },
+        {
+          "title": "Accurate Task Statistics",
+          "description": "Queen and task statistics now count only completed tasks, excluding deleted checkups, harvests and planned tasks that are not done."
+        },
+        {
+          "title": "NFC Tags in iOS App",
+          "description": "The b.tree iOS app can now read, write and clear NFC tags and select hives via NFC in a QuickTool, matching the Android experience."
+        },
+        {
+          "title": "BeeBreed Stores Guidance",
+          "description": "The breeding mode settings now explain how to record stores (VORRAT) for BeeBreed as a harvest with the estimated honey left in the colony."
+        },
+        {
+          "title": "NFC Button Hidden When Unsupported",
+          "description": "The NFC button no longer appears in browsers without NFC support such as Safari, instead of showing an error when tapped."
+        }
+      ]
+    },
+    {
       "version": "Web app 7.17.1",
       "versions": [
         "btree-client-7.17.1"
@@ -5553,6 +5599,52 @@
     }
   ],
   "de": [
+    {
+      "version": "Web-App 7.18.0 · Server 7.20.0",
+      "versions": [
+        "btree-server-7.20.0",
+        "btree-client-7.18.0"
+      ],
+      "date": "2026-12-25",
+      "items": [
+        {
+          "title": "BeeBreed Leistungstest-Export",
+          "description": "Im BeeBreed-Zuchtmodus zeigt eine neue Seite Leistungstest unter Königinnen die Leistungswerte jeder Königin für ein Testjahr an und lädt eine CSV-Datei für den BeeBreed-Datenimport herunter."
+        },
+        {
+          "title": "KI-Agent Königinnenverwaltung",
+          "description": "WizBee und verbundene KI-Agenten können jetzt Königinnen anlegen und deren Details wie Name, Zeichenfarbe, Geburtsdatum, Rasse, Paarung, Status, Stock und Tags bearbeiten."
+        },
+        {
+          "title": "Leistungstest-Filter",
+          "description": "Die Seite Leistungstest filtert Königinnen jetzt nach Geburtsjahr, zeigt Warnungen als kurze Labels mit Volltext beim Darüberfahren an und enthält ein Suchfeld. Infoboxen in der gesamten App sind im hellen Modus besser lesbar."
+        },
+        {
+          "title": "Eigene Tags für Einträge",
+          "description": "Erstelle eigene Tags unter Einstellungen und hänge sie an Stände, Stöcke, Königinnen, Fütterungen, Behandlungen und Kontrollen an. Tags erscheinen als farbige Chips und können die Stock-, Königinnen- und Aufgabenlisten filtern."
+        },
+        {
+          "title": "Stärkere Kontosicherheit",
+          "description": "Das Ändern deiner E-Mail oder deines Passworts erfordert jetzt dein aktuelles Passwort, Passwörter müssen mindestens 8 Zeichen haben, und das Ändern deines Passworts meldet alle anderen Geräte ab. Ein neuer Button in den Einstellungen lässt dich alle anderen Sitzungen abmelden."
+        },
+        {
+          "title": "Genauere Aufgabenstatistik",
+          "description": "Königinnen- und Aufgabenstatistiken zählen jetzt nur abgeschlossene Aufgaben, ohne gelöschte Kontrollen, Ernten und geplante Aufgaben, die nicht erledigt sind."
+        },
+        {
+          "title": "NFC-Tags in der iOS-App",
+          "description": "Die b.tree iOS-App kann jetzt NFC-Tags lesen, beschreiben und löschen und Stöcke per NFC in einem QuickTool auswählen, passend zur Android-Erfahrung."
+        },
+        {
+          "title": "BeeBreed-Hinweis zu Vorräten",
+          "description": "Die Einstellungen des Zuchtmodus erklären jetzt, wie du Vorräte (VORRAT) für BeeBreed als Ernte mit dem geschätzten Honig im Volk erfassen kannst."
+        },
+        {
+          "title": "NFC-Button bei fehlender Unterstützung ausgeblendet",
+          "description": "Der NFC-Button erscheint nicht mehr in Browsern ohne NFC-Unterstützung wie Safari, anstatt beim Antippen einen Fehler anzuzeigen."
+        }
+      ]
+    },
     {
       "version": "Web-App 7.17.1",
       "versions": [
