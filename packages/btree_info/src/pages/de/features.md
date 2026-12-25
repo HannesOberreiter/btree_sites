@@ -20,6 +20,12 @@ b.tree kann als digitale Stockkarte für Kontrollen, Beobachtungen, Maßnahmen, 
 
 [Mehr zur digitalen Stockkarte](/de/features/hive-records/)
 
+### Tags
+
+Vergib eigene Tags, z. B. „Schwarm“, „verkauft“ oder „Zuchtlinie A“, an Bienenstände, Völker, Königinnen, Fütterungen, Behandlungen und Kontrollen. Tags stehen als farbige Etiketten neben der Notiz, erscheinen in den Tabellen und auf den Seiten von Volk und Bienenstand und filtern die Tabellen für Völker, Königinnen und Aufgaben. Für jeden Tag legst du fest, für welche Einträge er gilt.
+
+[So funktionieren Tags](/de/doc-first-steps/#tags)
+
 ### Tabellarische Daten für größere Imkereien
 
 Viele Bereiche in b.tree arbeiten mit Tabellen, weil Tabellen bei vielen Datensätzen besonders effizient sind. Du kannst Imkereidaten schnell überblicken, sortieren, filtern und vergleichen. Das ist hilfreich für Erwerbsimker, Bio-Imker und Wanderimker mit vielen Völkern.

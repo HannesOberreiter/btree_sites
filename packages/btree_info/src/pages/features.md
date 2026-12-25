@@ -20,6 +20,12 @@ Use b.tree as a digital hive record system for inspections, observations, action
 
 [More about digital hive records](/features/hive-records/)
 
+### Tags
+
+Add your own tags, for example "swarm", "sold" or "breeding line A", to apiaries, hives, queens, feedings, treatments and checkups. Tags sit next to the note as coloured labels, show in the tables and on the hive and apiary pages, and let you filter the hive, queen and task tables. You decide for each tag which records it applies to.
+
+[How tags work](/doc-first-steps/#tags)
+
 ### Tabular data for large operations
 
 Many parts of b.tree use tables because tables are still the fastest way to work with many records. You can scan, sort, filter, and compare hive data without losing context. This is useful for professional beekeepers, organic beekeepers, and migratory operations with many colonies.

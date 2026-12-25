@@ -160,6 +160,7 @@ Open your preferred skill editor, then copy the **skill installation prompt** fr
 - **Voice-Controlled Beekeeping** — "Hey Claude, log a feeding of 3:2 sugar syrup for all hives in the meadow apiary"
 - **Automated Reports** — Have your agent generate weekly summaries of treatments and inspections
 - **Recurring Tasks** — Set up agents to create seasonal feeding or treatment schedules
+- **Tagging** — "Tag all hives in the meadow apiary with 'breeding line A'": agents read your tags with `listTags` and set them on apiaries, hives and tasks
 - **Weather-Aware Management** — Agents can check apiary weather before suggesting actions
 - **Multi-Platform** — Works with any AI agent that supports HTTP tool calls
 
