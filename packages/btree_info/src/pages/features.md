@@ -52,6 +52,10 @@ Plan upcoming work with tasks and calendar entries. Premium users can subscribe 
 
 Create queen rearing methods, plan breeding series, assign queens to colonies, and keep queen-related dates visible in the calendar. b.tree supports structured queen documentation instead of scattered paper notes.
 
+The breeding mode for BeeBreed adds the breeding ratings to the checkups and exports the performance test values of each queen as a CSV file for the BeeBreed data import.
+
+[More about the BeeBreed performance test export](/features/beebreed-performance-test/)
+
 ### Statistics and comparison
 
 Use responsive statistics to compare harvests, feedings, treatments, varroa data, queen data, and colony performance. Structured records become a data advantage for future decisions.

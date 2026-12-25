@@ -29,6 +29,10 @@ export const SIDEBAR = {
       children: [
         { text: 'Digital Hive Records', link: 'features/hive-records/' },
         { text: 'Organic Beekeeping', link: 'features/organic-beekeeping/' },
+        {
+          text: 'BeeBreed Performance Test',
+          link: 'features/beebreed-performance-test/',
+        },
       ],
     },
     { text: 'Price', link: 'price/' },
@@ -59,6 +63,10 @@ export const SIDEBAR = {
       children: [
         { text: 'Digitale Stockkarte', link: 'de/features/hive-records/' },
         { text: 'Bio-Imkerei', link: 'de/features/organic-beekeeping/' },
+        {
+          text: 'BeeBreed-Leistungsprüfung',
+          link: 'de/features/beebreed-performance-test/',
+        },
       ],
     },
     { text: 'Preis', link: 'de/price/' },

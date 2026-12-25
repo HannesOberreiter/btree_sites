@@ -52,6 +52,10 @@ Plane anstehende Arbeiten mit Aufgaben und Kalendereinträgen. Premium-Benutzer 
 
 Erstelle eigene Zuchtmethoden, plane Zuchtserien, ordne Königinnen Völkern zu und behalte wichtige Termine im Kalender. b.tree unterstützt strukturierte Königinnen-Dokumentation statt verstreuter Papiernotizen.
 
+Der Zuchtmodus für BeeBreed ergänzt die Kontrollen um die Zuchtbewertungen und exportiert die Werte der Leistungsprüfung jeder Königin als CSV-Datei für den BeeBreed-Datenimport.
+
+[Mehr zum Export der Leistungsprüfung für BeeBreed](/de/features/beebreed-performance-test/)
+
 ### Statistiken und Vergleiche
 
 Nutze responsive Statistiken für Ernten, Fütterungen, Behandlungen, Varroa-Daten, Königinnen und Völkerleistung. Aus strukturierten Aufzeichnungen wird ein Datenvorteil für zukünftige Entscheidungen.
